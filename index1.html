@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ruturaj Pawar, the quiet innovator</title>
+<meta name="claude:search" content="Personal developer portfolio of Ruturaj Pawar, a B.Tech student. A dark editorial page with electric lime accents and an interactive field of lines that bends around the pointer. Visitors browse projects, working principles and contact links.">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Instrument+Serif:ital@1&family=JetBrains+Mono&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0c0d0b;--ink:#eeeade;--mute:#939589;--line:#2b2d27;--lime:#c6ff3d;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{background:var(--bg);color:var(--ink);font:17px/1.6 "Bricolage Grotesque",system-ui,sans-serif}
+a{color:inherit}a:focus-visible{outline:2px solid var(--lime);outline-offset:4px}
+.wrap{max-width:1180px;margin:auto;padding:0 clamp(20px,5vw,56px)}
+.note{font:12px/1.5 "JetBrains Mono",monospace;color:var(--mute)}
+em{font-family:"Instrument Serif",Georgia,serif;font-weight:400}
+nav{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:20px 0;border-bottom:1px solid var(--line)}
+.dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--lime);margin-right:8px}
+.hero{position:relative;min-height:88vh;display:flex;flex-direction:column;justify-content:center;padding:48px 0}
+canvas{position:absolute;inset:0;width:100%;height:100%;opacity:.8}
+.hero>:not(canvas){position:relative}
+h1{font-size:clamp(3rem,10vw,8.2rem);line-height:.9;font-weight:800;letter-spacing:-.04em;text-transform:uppercase;max-width:10ch}
+.second{font-size:clamp(1.7rem,3.6vw,2.8rem);color:var(--lime);margin:18px 0 40px}
+.intro{margin-left:auto;max-width:440px;border-left:1px solid var(--line);padding-left:24px;background:#0c0d0bd9}
+.intro strong{display:block;font:italic 400 2.6rem/1.1 "Instrument Serif",Georgia,serif}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+.btn{padding:12px 22px;border:1px solid var(--line);text-decoration:none;transition:border-color .2s}
+.btn:hover{border-color:var(--lime)}.btn.go{background:var(--lime);border-color:var(--lime);color:var(--bg);font-weight:600}
+.scroll{margin-top:40px}
+section{border-top:1px solid var(--line);padding:clamp(64px,10vw,130px) 0}
+h2{font-size:clamp(2rem,5vw,4rem);line-height:1;letter-spacing:-.03em;font-weight:600;margin-bottom:40px}
+.big{font-size:clamp(1.8rem,4vw,3.2rem);line-height:1.2;max-width:22ch;margin-left:auto}
+.row{display:grid;grid-template-columns:1.2fr 1fr auto;gap:12px 32px;align-items:baseline;border-top:1px solid var(--line);padding:30px 0}
+.row h3{font-size:clamp(1.4rem,2.6vw,2.1rem);line-height:1.15;font-weight:600;transition:color .2s}
+.row:hover h3{color:var(--lime)}.row p{color:var(--mute)}
+.ways{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:40px}
+.ways div:nth-child(2){margin-top:32px}.ways div:nth-child(3){margin-top:64px}
+.ways h3{font:italic 400 2.2rem "Instrument Serif",Georgia,serif}.ways p{color:var(--mute)}
+footer{padding:24px 0 32px;border-top:1px solid var(--line)}
+@media(max-width:700px){.row{grid-template-columns:1fr}.ways div{margin-top:0!important}.intro{margin-left:0}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav class="note"><span>Student developer, B.Tech</span><span><i class="dot"></i>Open to learning and collaborating</span></nav>
+<header class="hero">
+<canvas id="field" aria-hidden="true"></canvas>
+<h1>Not built to follow a template.</h1>
+<p class="second"><em>Here to explore what’s possible.</em></p>
+<div class="intro">
+<p>Hey, I’m <strong>Ruturaj Pawar.</strong> A curious mind exploring technology, creating ideas, and building things that matter.</p>
+<div class="btns"><a class="btn go" href="#work">Explore my work</a><a class="btn" href="#contact">Let’s connect</a></div>
+</div>
+<a class="note scroll" href="#about">↓ scroll, the path keeps going</a>
+</header>
+<main>
+<section id="about"><p class="big">I don’t follow one path. I explore possibilities, experiment with ideas, and <em style="color:var(--lime)">create my own direction.</em></p></section>
+<section id="work">
+<h2>Things I’m working through</h2>
+<article class="row"><h3>[Your first project]</h3><p>The question that made you start it.</p><span class="note">To be added</span></article>
+<article class="row"><h3>[Your second project]</h3><p>What you tried, and what it taught you.</p><span class="note">To be added</span></article>
+<article class="row"><h3>The next experiment</h3><p>Still a question. That’s the good part.</p><span class="note">Open</span></article>
+</section>
+<section>
+<h2>How I move</h2>
+<div class="ways">
+<div><h3>Curious first</h3><p>I ask why before I pick a tool.</p></div>
+<div><h3>Try, then judge</h3><p>An odd idea gets a small experiment before it gets a no.</p></div>
+<div><h3>Calm, then bold</h3><p>Think it over quietly. Then build without flinching.</p></div>
+</div>
+</section>
+<section id="contact">
+<h2>Think differently.<br><em style="color:var(--lime)">Build fearlessly.</em></h2>
+<p>Curious by nature. Creative by instinct. Building by choice.</p>
+<div class="btns" id="links"></div>
+</section>
+</main>
+<footer class="note">Minimal outside. Curious inside. Ambitious always.</footer>
+</div>
+<script>
+// Add your links here; empty ones are marked as coming soon.
+const LINKS={Email:"",GitHub:"",LinkedIn:""};
+for(const [name,value] of Object.entries(LINKS)){
+  const a=document.createElement(value?"a":"span");a.className="btn";
+  a.textContent=value?name:name+", coming soon";
+  if(value){a.href=name==="Email"?"mailto:"+value:value;a.target="_blank";a.rel="noopener"}
+  document.getElementById("links").append(a);
+}
+const c=document.getElementById("field"),x=c.getContext("2d"),still=matchMedia("(prefers-reduced-motion: reduce)").matches;
+let w,h,mx=-999,my=-999,t=0,on=true;
+function size(){const d=devicePixelRatio||1;w=c.clientWidth;h=c.clientHeight;c.width=w*d;c.height=h*d;x.setTransform(d,0,0,d,0,0);draw()}
+function draw(){
+  x.clearRect(0,0,w,h);
+  for(let i=0;i<22;i++){
+    const odd=i===7;x.beginPath();
+    for(let px=0;px<=w+12;px+=12){
+      const k=px/w;
+      let y=h*.08+i*h*.014+Math.sin(k*5+i*.22+t)*18*k;
+      if(odd)y+=Math.pow(k,3)*h*.55+Math.sin(k*11+t*2)*14*k;
+      const dx=px-mx,dy=y-my,f=Math.exp(-(dx*dx+dy*dy)/9000);
+      y+=(dy<0?-1:1)*f*42;
+      px?x.lineTo(px,y):x.moveTo(px,y);
+    }
+    x.strokeStyle=odd?"#c6ff3d":"#34372e";x.lineWidth=odd?2:1;x.stroke();
+  }
+}
+const hero=c.parentElement;
+hero.addEventListener("pointermove",e=>{const r=c.getBoundingClientRect();mx=e.clientX-r.left;my=e.clientY-r.top;if(still)draw()});
+hero.addEventListener("pointerleave",()=>{mx=my=-999;if(still)draw()});
+new IntersectionObserver(e=>on=e[0].isIntersecting).observe(c);
+addEventListener("resize",size);size();
+if(!still)(function loop(){if(on){t+=.006;draw()}requestAnimationFrame(loop)})();
+</script>
+</body>
+</html>
